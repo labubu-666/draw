@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        background-color: ivory;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      #toolbar {
+        margin-bottom: 10px;
+      }
+      #canvas {
+        border: 1px solid red;
+        cursor: text;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="toolbar">
+      <button id="drawRect">Draw Rectangle</button>
+      <button id="drawArrow">Draw Arrow</button>
+      <button id="selectObject">Select object</button>
+      <button id="deleteObject">Delete object</button>
+      <button id="addText">Add Text</button>
+      <button id="exportJSON">Export JSON</button>
+      <button id="importJSON">Import JSON</button>
+      <input type="file" id="fileInput" style="display: none" accept=".json" />
+    </div>
+    <canvas id="canvas" width="500" height="500"></canvas>
+    <script src="./index.ts"></script>
+  </body>
+</html>
